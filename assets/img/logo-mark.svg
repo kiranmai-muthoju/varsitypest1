@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 112" role="img" aria-label="Varsity Pest 1 shield mark">
+  <title>Varsity Pest 1</title>
+
+  <defs>
+    <linearGradient id="vp-shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#63D94F"/>
+      <stop offset="55%" stop-color="#3FBE2F"/>
+      <stop offset="100%" stop-color="#1F7A14"/>
+    </linearGradient>
+  </defs>
+
+  <!-- outer black shield -->
+  <path fill="#0B0F0D"
+        d="M50 2 L96 16 V58 c0 28-21 44-46 52 C25 102 4 86 4 58 V16 Z"/>
+
+  <!-- inner green shield -->
+  <path fill="url(#vp-shield)"
+        d="M50 10 L89 22 V58 c0 23-18 37-39 44 C29 96 11 82 11 58 V22 Z"/>
+
+  <!-- crosshair ring + ticks -->
+  <g stroke="#FFFFFF" stroke-width="3.4" fill="none" stroke-linecap="round">
+    <circle cx="50" cy="54" r="22"/>
+    <path d="M50 20 V40 M50 68 V88 M16 54 H36 M64 54 H84"/>
+  </g>
+
+  <!-- insect silhouette -->
+  <g fill="#0B0F0D" stroke="#0B0F0D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- antennae -->
+    <path fill="none" d="M47 38 C43 32 39 29 35 28 M53 38 C57 32 61 29 65 28"/>
+    <!-- legs -->
+    <path fill="none" d="M45 47 L35 42 L31 46 M44 53 L32 53 L28 58 M45 59 L35 65 L32 70"/>
+    <path fill="none" d="M55 47 L65 42 L69 46 M56 53 L68 53 L72 58 M55 59 L65 65 L68 70"/>
+    <!-- body -->
+    <circle cx="50" cy="42" r="5.2" stroke="none"/>
+    <ellipse cx="50" cy="51" rx="5.4" ry="5.4" stroke="none"/>
+    <ellipse cx="50" cy="63" rx="7.2" ry="9.6" stroke="none"/>
+  </g>
+</svg>

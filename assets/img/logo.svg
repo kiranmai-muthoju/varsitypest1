@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 132" role="img" aria-label="Varsity Pest 1 - Pest Control">
+  <title>Varsity Pest 1 &#8212; Pest Control</title>
+  <!--
+    Full lockup, used for social/OG sharing and as a standalone asset.
+    NOTE: the wordmark below is LIVE SVG TEXT, so it falls back to a generic
+    condensed face on machines without Barlow Condensed. The site header does
+    NOT use this file - it pairs logo-mark.svg with real HTML text so the
+    webfont always applies. Swap in your real logo export when you have it.
+  -->
+  <defs>
+    <linearGradient id="lk-shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"  stop-color="#63D94F"/>
+      <stop offset="55%" stop-color="#3FBE2F"/>
+      <stop offset="100%" stop-color="#1F7A14"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(4,6) scale(1.07)">
+    <path fill="#0B0F0D" d="M50 2 L96 16 V58 c0 28-21 44-46 52 C25 102 4 86 4 58 V16 Z"/>
+    <path fill="url(#lk-shield)" d="M50 10 L89 22 V58 c0 23-18 37-39 44 C29 96 11 82 11 58 V22 Z"/>
+    <g stroke="#FFFFFF" stroke-width="3.4" fill="none" stroke-linecap="round">
+      <circle cx="50" cy="54" r="22"/>
+      <path d="M50 20 V40 M50 68 V88 M16 54 H36 M64 54 H84"/>
+    </g>
+    <g fill="#0B0F0D" stroke="#0B0F0D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path fill="none" d="M47 38 C43 32 39 29 35 28 M53 38 C57 32 61 29 65 28"/>
+      <path fill="none" d="M45 47 L35 42 L31 46 M44 53 L32 53 L28 58 M45 59 L35 65 L32 70"/>
+      <path fill="none" d="M55 47 L65 42 L69 46 M56 53 L68 53 L72 58 M55 59 L65 65 L68 70"/>
+      <circle cx="50" cy="42" r="5.2" stroke="none"/>
+      <ellipse cx="50" cy="51" rx="5.4" ry="5.4" stroke="none"/>
+      <ellipse cx="50" cy="63" rx="7.2" ry="9.6" stroke="none"/>
+    </g>
+  </g>
+
+  <g font-family="'Barlow Condensed','Oswald','Arial Narrow',Impact,sans-serif" font-weight="800">
+    <text x="132" y="56" font-size="54" letter-spacing="1.5" fill="#0B0F0D">VARSITY</text>
+    <text x="132" y="100" font-size="42" letter-spacing="1.5" fill="#0B0F0D">PEST</text>
+    <text x="228" y="102" font-size="54" fill="#3FBE2F" stroke="#0B0F0D" stroke-width="1.5">1</text>
+    <text x="132" y="122" font-size="13" letter-spacing="4.5" font-weight="700" fill="#1F7A14">PEST CONTROL</text>
+  </g>
+</svg>

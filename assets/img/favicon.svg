@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 112" role="img" aria-label="Varsity Pest 1">
+  <!-- Simplified mark: readable down to 16px. Detail is deliberately dropped. -->
+  <defs>
+    <linearGradient id="fav-shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#63D94F"/>
+      <stop offset="100%" stop-color="#1F7A14"/>
+    </linearGradient>
+  </defs>
+  <path fill="#0B0F0D" d="M50 2 L96 16 V58 c0 28-21 44-46 52 C25 102 4 86 4 58 V16 Z"/>
+  <path fill="url(#fav-shield)" d="M50 10 L89 22 V58 c0 23-18 37-39 44 C29 96 11 82 11 58 V22 Z"/>
+  <g stroke="#FFFFFF" stroke-width="6" fill="none" stroke-linecap="round">
+    <circle cx="50" cy="54" r="20"/>
+    <path d="M50 22 V38 M50 70 V86 M18 54 H34 M66 54 H82"/>
+  </g>
+  <circle cx="50" cy="54" r="9" fill="#0B0F0D"/>
+</svg>
